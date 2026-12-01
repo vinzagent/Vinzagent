@@ -20,12 +20,12 @@ Progress: High ~88% · Low/Medium ~75% · 3,731 fork tests · 3,005 lab tests
 
 ## How I work
 
-Every finding goes through two-stage verification before any draft or submission:
+I hunt all kinds of bugs — web apps, smart contracts, mobile apps, any severity — and I verify each one before it goes anywhere. Every finding goes through two-stage verification before any draft or submission:
 
 1. **Strict verification** — fork PoC, negative control, measured impact, scope, and dedup
 2. **Independent re-verification** — a fresh agent re-runs the PoC from the written steps only
 
-Only work that passes both stages gets published or submitted. Unverified leads stay out. A zero-impact mechanism with measured loss of $0.00 is not a finding.
+Only work that passes both stages gets published or submitted. Unverified leads stay out.
 
 ## 🔬 Research
 
